@@ -1,0 +1,211 @@
+/* Custom component styles that extend Tailwind */
+
+/* Loading spinner */
+.loader {
+  border-top-color: #00f3ff;
+  animation: spin 1s ease-in-out infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Custom modal backdrop */
+.modal-backdrop {
+  background: rgba(0, 0, 0, 0.8);
+  backdrop-filter: blur(10px);
+}
+
+/* Gradient borders */
+.gradient-border {
+  position: relative;
+  background: linear-gradient(45deg, #00f3ff, #b967ff, #ff2a6d, #00ff9f);
+  padding: 2px;
+  border-radius: 12px;
+}
+
+.gradient-border::before {
+  content: '';
+  position: absolute;
+  inset: 2px;
+  background: #1a1a2e;
+  border-radius: 10px;
+  z-index: -1;
+}
+
+/* Neon text effects */
+.neon-text {
+  color: #00f3ff;
+  text-shadow: 
+    0 0 5px #00f3ff,
+    0 0 10px #00f3ff,
+    0 0 15px #00f3ff,
+    0 0 20px #00f3ff;
+}
+
+.neon-text-purple {
+  color: #b967ff;
+  text-shadow: 
+    0 0 5px #b967ff,
+    0 0 10px #b967ff,
+    0 0 15px #b967ff,
+    0 0 20px #b967ff;
+}
+
+/* Custom scrollbar for specific elements */
+.custom-scrollbar {
+  scrollbar-width: thin;
+  scrollbar-color: #4a5568 #2d3748;
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: #2d3748;
+  border-radius: 3px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #4a5568;
+  border-radius: 3px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #718096;
+}
+
+/* Hover effects */
+.hover-lift {
+  transition: transform 0.2s ease-in-out;
+}
+
+.hover-lift:hover {
+  transform: translateY(-2px);
+}
+
+.hover-glow:hover {
+  box-shadow: 
+    0 0 10px rgba(0, 243, 255, 0.3),
+    0 0 20px rgba(0, 243, 255, 0.2),
+    0 0 30px rgba(0, 243, 255, 0.1);
+}
+
+/* Focus states */
+.focus-neon:focus {
+  outline: none;
+  box-shadow: 
+    0 0 0 2px #1a1a2e,
+    0 0 0 4px #00f3ff,
+    0 0 20px rgba(0, 243, 255, 0.5);
+}
+
+/* Button variants */
+.btn-danger {
+  @apply bg-red-600 text-white px-6 py-3 rounded-lg font-semibold hover:bg-red-700 transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-red-500 focus:ring-offset-2 focus:ring-offset-dark-100;
+}
+
+.btn-ghost {
+  @apply text-gray-300 px-6 py-3 rounded-lg font-semibold hover:text-white hover:bg-dark-300 transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-white focus:ring-offset-2 focus:ring-offset-dark-100;
+}
+
+/* Card variants */
+.card-glow {
+  box-shadow: 
+    0 4px 20px rgba(0, 243, 255, 0.1),
+    0 0 0 1px rgba(0, 243, 255, 0.1);
+}
+
+.card-hover {
+  transition: all 0.3s ease;
+}
+
+.card-hover:hover {
+  transform: translateY(-4px);
+  box-shadow: 
+    0 8px 30px rgba(0, 243, 255, 0.15),
+    0 0 0 1px rgba(0, 243, 255, 0.2);
+}
+
+/* Form styles */
+.form-group {
+  @apply mb-6;
+}
+
+.form-label {
+  @apply block text-sm font-medium text-gray-300 mb-2;
+}
+
+.form-error {
+  @apply mt-1 text-sm text-red-500;
+}
+
+.form-success {
+  @apply mt-1 text-sm text-green-500;
+}
+
+/* Badge variants */
+.badge {
+  @apply inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium;
+}
+
+.badge-new {
+  @apply bg-green-500 text-white;
+}
+
+.badge-auction {
+  @apply bg-gradient-to-r from-neon-pink to-neon-purple text-white;
+}
+
+.badge-featured {
+  @apply bg-yellow-500 text-black;
+}
+
+.badge-sold {
+  @apply bg-red-500 text-white;
+}
+
+/* Alert variants */
+.alert {
+  @apply p-4 rounded-lg border;
+}
+
+.alert-success {
+  @apply bg-green-500/10 border-green-500 text-green-500;
+}
+
+.alert-error {
+  @apply bg-red-500/10 border-red-500 text-red-500;
+}
+
+.alert-warning {
+  @apply bg-yellow-500/10 border-yellow-500 text-yellow-500;
+}
+
+.alert-info {
+  @apply bg-blue-500/10 border-blue-500 text-blue-500;
+}
+
+/* Table styles */
+.table {
+  @apply w-full;
+}
+
+.table th {
+  @apply px-6 py-3 text-left text-xs font-medium text-gray-400 uppercase tracking-wider bg-dark-300;
+}
+
+.table td {
+  @apply px-6 py-4 whitespace-nowrap text-sm text-gray-300;
+}
+
+.table tr {
+  @apply border-b border-gray-700;
+}
+
+.table tr:hover {
+  @apply bg-dark-300;
+}
